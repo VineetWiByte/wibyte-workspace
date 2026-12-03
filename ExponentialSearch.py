@@ -4,24 +4,30 @@ import math
 Xmax = 100
 low = 1
 high = Xmax
+ncomp = 0
 X = random.randint(1, Xmax)
-X = 1
-Xlim = 1
 
-Ncomp = 0
+
+
+
+X = 210000
+
+
+Xlim = 1
+ncomp = 0
 while X > Xlim: 
-    Ncomp += 1
+    ncomp += 1
     Xlim *= 2
 
-low = int(Xlim/2)
+low = Xlim//2
 high = Xlim
 
-print(low, high, X)
+print(low, high, ncomp+1)
 
 while low <= high: 
-    mid = (low + high)//2
-    Ncomp += 1
+    mid = (low + high)//2 
     print(f'low = {low}, high = {high}, mid = {mid}')
+    ncomp += 1   
     if mid == X:
         print('found', mid)
         break
@@ -30,7 +36,6 @@ while low <= high:
     else: 
         high = mid - 1
 
-print(Ncomp, math.log2(X))
+print(low, high, X, ncomp+1)
 
 
-    
