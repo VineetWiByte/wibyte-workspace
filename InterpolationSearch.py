@@ -5,7 +5,7 @@ incr = 10
 N = 10
 L = [0 for _ in range(N)]
 for kk in range(1, N):
-    L[kk] = L[kk-1] + incr + random.randint(-1, 1)*0
+    L[kk] = L[kk-1] + incr + random.randint(-1, 1)*2
 
 print(L)
 
