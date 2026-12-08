@@ -1,7 +1,31 @@
-X = 20121
+X = 500
 
-low = 0
+low = 1
 high = X
+
+while low <= high: 
+    mid = (low + high)//2
+    print(f'low = {low}, high = {high}, mid = {mid}')
+    input()
+    if mid * mid > X:
+        loc = mid
+        high = mid - 1
+    else: 
+        low = mid + 1
+        
+print(loc, loc*loc)
+
+
+
+
+
+
+
+
+
+input()
+
+
 
 
 # Largest integer for which sq(number) <= X
@@ -10,11 +34,11 @@ high = X
 while low <= high: 
     mid = (low + high)//2
     print(f'low = {low}, high = {high}, mid = {mid}')
-    if mid * mid > X:
+    if mid * mid <= X:
         loc = mid
-        high = mid - 1
-    else: 
         low = mid + 1
+    else: 
+        high = mid - 1
         
 print(loc, loc*loc)
 
