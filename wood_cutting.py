@@ -1,18 +1,14 @@
-M = [20, 15, 10, 17]
 heights = [4, 42, 40, 26, 46]
 
-# How many rows we can form. 
-
-# The largest integer n so that (n)(n + 1)/2 <= Ncoins
 low = 0
 high = max(heights)
 Hneeded = 20
 
 def wood_collected(H): 
-    # The length of the wood collected if height is H
+    # The length of the wood collected if height of the blade is H
     collected = 0
-    for log in heights: 
-        collected += max(0, log - H)
+    for tree in heights: 
+        collected += max(0, tree - H)
     return collected
 
 
