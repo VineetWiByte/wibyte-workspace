@@ -11,8 +11,8 @@ Hneeded = 20
 def wood_collected(H): 
     # The length of the wood collected if height is H
     collected = 0
-    for logs in M: 
-        collected += max(0, logs - H)
+    for log in heights: 
+        collected += max(0, log - H)
     return collected
 
 
