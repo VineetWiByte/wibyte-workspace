@@ -1,8 +1,8 @@
-heights = [4, 42, 40, 26, 46]
+heights = [4, 42, 40, 26, 46, 12, 21, 32, 12]
 
 low = 0
 high = max(heights)
-Hneeded = 20
+Hneeded = 40
 
 def wood_collected(H): 
     # The length of the wood collected if height of the blade is H

@@ -1,4 +1,4 @@
-X = 500
+X = 500242457
 
 low = 1
 high = X
@@ -6,12 +6,12 @@ high = X
 while low <= high: 
     mid = (low + high)//2
     print(f'low = {low}, high = {high}, mid = {mid}')
-    input()
-    if mid * mid > X:
+    #input()
+    if mid * mid <= X:
         loc = mid
-        high = mid - 1
-    else: 
         low = mid + 1
+    else: 
+        high = mid - 1
         
 print(loc, loc*loc)
 
